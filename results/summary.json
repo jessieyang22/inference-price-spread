@@ -1,0 +1,22 @@
+{
+ "snapshot": "2026-12-17T1708Z",
+ "blend": "0.75*input + 0.25*output, USD per 1M tokens",
+ "min_endpoints": 3,
+ "uptime_floor_pct": 99.0,
+ "context_share": 0.9,
+ "n_models": 68,
+ "n_endpoints": 775,
+ "median_max_over_min": 2.3717,
+ "share_spread_ge_2x": 0.6471,
+ "median_cheapest_saving_vs_median": 0.3534,
+ "share_cheapest_lower_precision": 0.3676,
+ "share_cheapest_unknown_precision": 0.1765,
+ "share_cheapest_short_context": 0.1471,
+ "share_cheapest_no_tools": 0.1324,
+ "share_cheapest_low_uptime": 0.1618,
+ "share_cheapest_meets_spec": 0.2941,
+ "n_models_with_spec_endpoint": 62,
+ "median_spec_premium_over_cheapest": 0.2261,
+ "median_spec_saving_vs_median": 0.2,
+ "median_cheapest_saving_vs_median_spec_models": 0.3458
+}
